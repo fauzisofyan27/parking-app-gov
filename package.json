@@ -1,0 +1,20 @@
+{
+  "name": "parking-app-gov",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Super App Parkir - Government variant (multi-site Dinas Perhubungan / Kota Bogor & Kota Depok deployments)",
+  "workspaces": [
+    "backend",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:superadmin": "npm run dev --workspace=apps/superadmin",
+    "dev:petugas": "npm run dev --workspace=apps/petugas",
+    "db:migrate": "npm run db:migrate --workspace=backend",
+    "db:generate": "npm run db:generate --workspace=backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
